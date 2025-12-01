@@ -1,10 +1,7 @@
 services:
   - type: web
-    name: user-directory-frontend
-    env: static
-    buildCommand: ""        
-    staticPublishPath: .    
-    routes:
-      - type: rewrite
-        source: /*
-        destination: /index.html
+    name: user-directory-api
+    env: node
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    plan: free
